@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -6,419 +7,184 @@
   <meta name="theme-color" content="#08111f">
   <meta name="description" content="Direktori biodata mahasiswa 1B Informatika.">
   <title>1B Informatika — Digital Generation</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
+
 <body>
   <div class="ambient ambient-one"></div>
   <div class="ambient ambient-two"></div>
+
   <header class="topbar">
-    <a class="brand" href="#home" aria-label="1B Informatika beranda">
+    <a class="brand" href="#home">
       <span class="brand-mark">&lt;/&gt;</span>
       <span>INFORMATIKA <b>1B</b></span>
     </a>
+
     <nav>
       <a href="#home">Beranda</a>
       <a href="#class">Tentang Kelas</a>
       <a href="#students">Mahasiswa</a>
     </nav>
+
     <a class="top-cta" href="#students">Jelajahi kelas <span>↗</span></a>
   </header>
 
   <main>
     <section class="hero" id="home">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> UHAMKA · TEKNIK INFORMATIKA</div>
-        <p class="hero-kicker">ONE CLASS. MANY IDEAS. ONE FUTURE.</p>
-        <h1>Membangun Masa Depan <span>Digital</span><br> Bersama 1B.</h1>
-        <p class="hero-description">Tempat ide bertemu teknologi, tempat proses menjadi karya. Kenali orang-orang di balik generasi digital berikutnya.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#students">Kenali Anggota Kelas <span>→</span></a>
-          <a class="text-link" href="#class">Tentang kelas <span>↓</span></a>
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          UHAMKA · TEKNIK INFORMATIKA
         </div>
-        <div class="hero-note"><span class="note-line"></span><span>LEARN · BUILD · COLLABORATE</span></div>
+
+        <p class="hero-kicker">ONE CLASS. MANY IDEAS. ONE FUTURE.</p>
+
+        <h1>
+          Membangun Masa Depan
+          <span>Digital</span><br>
+          Bersama 1B.
+        </h1>
+
+        <p class="hero-description">
+          Tempat ide bertemu teknologi, tempat proses menjadi karya.
+          Kenali orang-orang di balik generasi digital berikutnya.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#students">
+            Kenali Anggota Kelas <span>→</span>
+          </a>
+          <a class="text-link" href="#class">
+            Tentang kelas <span>↓</span>
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <span class="note-line"></span>
+          <span>LEARN · BUILD · COLLABORATE</span>
+        </div>
       </div>
+
       <div class="hero-visual">
         <div class="visual-frame">
-          <div class="frame-top"><span>CLASS_ARCHIVE / 2026</span><span class="live-label"><i></i> CONNECTED</span></div>
+          <div class="frame-top">
+            <span>CLASS_ARCHIVE / 2026</span>
+            <span class="live-label"><i></i> CONNECTED</span>
+          </div>
+
           <div class="class-photo">
-            <img src="images/foto-kelas.jpg" alt="Foto bersama mahasiswa kelas 1B Informatika"
-                 onerror="this.style.display='none'; document.getElementById('photoPlaceholder').style.display='flex';">
+            <img
+              src="images/foto-kelas.jpg"
+              alt="Foto mahasiswa kelas 1B Informatika"
+              onerror="this.style.display='none'; document.getElementById('photoPlaceholder').style.display='flex';"
+            >
+
             <div class="photo-placeholder" id="photoPlaceholder">
               <span class="placeholder-icon">＋</span>
               <strong>FOTO KELAS 1B</strong>
-              <small>Letakkan foto kelas di<br><code>images/foto-kelas.jpg</code></small>
+              <small>
+                Letakkan foto kelas di<br>
+                <code>images/foto-kelas.jpg</code>
+              </small>
             </div>
-            <div class="photo-caption"><span>01 / OUR PEOPLE</span><b>1B INFORMATIKA</b></div>
+
+            <div class="photo-caption">
+              <span>01 / OUR PEOPLE</span>
+              <b>1B INFORMATIKA</b>
+            </div>
           </div>
         </div>
-        <div class="floating-chip chip-top"><span class="chip-symbol">⌘</span><span>CREATIVE<br><b>THINKERS</b></span></div>
-        <div class="floating-chip chip-bottom"><span class="chip-symbol">✳</span><span>FUTURE<br><b>BUILDERS</b></span></div>
+
+        <div class="floating-chip chip-top">
+          <span class="chip-symbol">⌘</span>
+          <span>CREATIVE<br><b>THINKERS</b></span>
+        </div>
+
+        <div class="floating-chip chip-bottom">
+          <span class="chip-symbol">✳</span>
+          <span>FUTURE<br><b>BUILDERS</b></span>
+        </div>
+
         <div class="visual-orbit"></div>
       </div>
+
       <div class="hero-index">01 — 03</div>
     </section>
 
     <section class="class-strip" id="class">
-      <div><span class="section-label">WHO WE ARE</span><h2>Bukan sekadar satu kelas.<br><span>Kami adalah ruang untuk bertumbuh.</span></h2></div>
-      <p>Kami belajar memahami teknologi, berani mencoba hal baru, dan saling mendukung untuk berkembang. Karena karya hebat tidak lahir dari kemampuan saja, tetapi juga dari kolaborasi.</p>
-      <div class="strip-stat"><strong>1B</strong><span>INFORMATIKA<br>UHAMKA</span></div>
+      <div>
+        <span class="section-label">WHO WE ARE</span>
+        <h2>
+          Bukan sekadar satu kelas.<br>
+          <span>Kami adalah ruang untuk bertumbuh.</span>
+        </h2>
+      </div>
+
+      <p>
+        Kami belajar memahami teknologi, berani mencoba hal baru,
+        dan saling mendukung untuk berkembang. Karena karya hebat
+        tidak lahir dari kemampuan saja, tetapi juga dari kolaborasi.
+      </p>
+
+      <div class="strip-stat">
+        <strong>1B</strong>
+        <span>INFORMATIKA<br>UHAMKA</span>
+      </div>
     </section>
 
     <section class="students-section" id="students">
       <div class="section-heading">
-        <div><span class="section-label">MEET THE PEOPLE</span><h2>Our <span>People.</span></h2><p>Setiap orang punya cerita, ide, dan potensi yang berbeda.</p></div>
-        <div class="student-count"><strong>21</strong><span>PROFIL<br>TERDAFTAR</span></div>
+        <div>
+          <span class="section-label">MEET THE PEOPLE</span>
+          <h2>Our <span>People.</span></h2>
+          <p>Setiap orang punya cerita, ide, dan potensi yang berbeda.</p>
+        </div>
+
+        <div class="student-count">
+          <strong id="totalStudents">35</strong>
+          <span>PROFIL<br>TERDAFTAR</span>
+        </div>
       </div>
+
       <div class="directory-tools">
-        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari nama mahasiswa..." autocomplete="off"><kbd>SEARCH</kbd></label>
-        <span class="directory-hint">PILIH KARTU UNTUK MELIHAT BIODATA <span>↗</span></span>
+        <label class="search-box">
+          <span>⌕</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Cari nama atau NIM mahasiswa..."
+            autocomplete="off"
+          >
+          <kbd>SEARCH</kbd>
+        </label>
+
+        <span class="directory-hint">
+          PILIH KARTU UNTUK MELIHAT BIODATA <span>↗</span>
+        </span>
       </div>
-      <div class="student-grid" id="studentGrid">
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/biodata_Hadi/index.html" aria-label="Buka biodata Muhammad Hadi">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/biodata_Hadi/profil.jpeg" alt="foto Hadi" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">MH</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Muhammad Hadi</h3>
-              <p>2603015040</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="profil.html?id=2" aria-label="Buka biodata Fardhan Firmansyah">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="images/Fardhan.jpg" alt="Foto Fardhan" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">FF</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Fardhan Firmansyah</h3>
-              <p>2603015084</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="profil.html?id=3" aria-label="Buka biodata Pahwilul Ustadi">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="images/Ustadi.jpg" alt="Foto Ustadi" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">PU</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Pahwilul Ustadi</h3>
-              <p>2603015092</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/Biodata_Yudhis/Yudhis.html" aria-label="Buka biodata Yusuf Yudhistira">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="images/Yudhis.JPG" alt="Foto Yudis" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">YY</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Yusuf Yudhistira</h3>
-              <p>2603015044</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/Biodata_Watsiq/Watsiq.html" aria-label="Buka biodata Watsiq Adaulah">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/Biodata_Watsiq/foto-profil.jpg" alt="Foto Watsiq" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">WA</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Watsiq Adaulah</h3>
-              <p>2603015074</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/AlifFarandhione/AlifFarandh1one.html" aria-label="Buka biodata Alif Farandhiya Naufal Abyan">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/AlifFarandhione/image1alif.jpeg" alt="Foto Alif" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">AF</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Alif Farandhiya Naufal Abyan</h3>
-              <p>2603015018</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/Biodata_Ibnu/profil.html?id=7" aria-label="Buka biodata Ibnu Haidar Jiyad">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/Biodata_Ibnu/Ibnu.jpg" alt="Foto Ibnu" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">IH</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Ibnu Haidar Jiyad</h3>
-              <p>2603015026</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="profil.html?id=8" aria-label="Buka biodata Ragil Prasetyo">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="images/Ragil.jpeg" alt="Foto Ragil" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">RP</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Ragil Prasetyo</h3>
-              <p>2603015042</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="profil.html?id=10" aria-label="Buka biodata Ibrahim Gathan Ramadhan">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="images/Gathan.jpeg" alt="Foto Gathan" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">IG</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Ibrahim Gathan Ramadhan</h3>
-              <p>2603015058</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/Biodata_Mahatir/Mah.html" aria-label="Buka biodata Mahatir Abdurrahman Saleh">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/Biodata_Mahatir/Mahatir.jpeg" alt="Foto Mahatir" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">MA</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Mahatir Abdurrahman Saleh</h3>
-              <p>2603015072</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/profil-gilang-1b-informatika/index.html" aria-label="Buka biodata Gilang Arya Saputra">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/profil-gilang-1b-informatika/1000418638.jpg" alt="Foto Gilang" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">GA</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Gilang Arya Saputra</h3>
-              <p>2603015002</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/biodata-ahnaf/index.html" aria-label="Buka biodata Ahnaf Habibi">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/biodata-ahnaf/assets/foto.png" alt="Ahnaf Habibi" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">AH</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Ahnaf Habibi</h3>
-              <p>2603015038</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/biodata_syahril_1b/index.html" aria-label="Buka biodata Syahril Ardiansyah">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/biodata_syahril_1b/assets/foto.jpg" alt="Foto Syahril" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">SA</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Syahril Ardiansyah</h3>
-              <p>2603015090</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/biodata-fasha-final/Biodata-Fasha index.html" aria-label="Buka biodata Fasha Anugrah Pratama">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/biodata-fasha-final/foto-fasha.jpg" alt="Foto Fasha" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">FA</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Fasha Anugrah Pratama</h3>
-              <p>2603015080</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/biodata_fiqih_danawangsa/index.html" aria-label="Buka biodata Fiqih Danawangsa">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/biodata_fiqih_danawangsa/assets/img/foto-profil.png" alt="Foto Fiqih" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">FD</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Fiqih Danawangsa</h3>
-              <p>2603015014</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/poster_buronan_project/index.html" aria-label="Buka biodata Fahri Wijayana">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/poster_buronan_project/12730.jpg" alt="Foto Fahri" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">FW</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Fahri Wijayana</h3>
-              <p>2601035016</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/biodata_rafi_saputra/index.html" aria-label="Buka biodata Muhammad Rafi Saputra">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/biodata_rafi_saputra/assets/foto-profil.jpg" alt="Foto Rafi" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">MR</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Muhammad Rafi Saputra</h3>
-              <p>2603015030</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/Website Biodata Yofan/Yofan.html" aria-label="Buka biodata Yofan Pratama Debi">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/Website Biodata Yofan/YofanImage.jpeg" alt="Foto Yofan" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">YP</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Yofan Pratama Debi</h3>
-              <p>2603015062</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/Biodata_/eja.html" aria-label="Buka biodata Muhammad Alfa Reza">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/Biodata_/WhatsApp Image 2026-12-03 at 12.33.16.jpeg" alt="Muhammad Alfa Reza" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">MA</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Muhammad Alfa Reza</h3>
-              <p>2603015068</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/Biodata Aqso/Biodata.html" aria-label="Buka biodata Muhammad Al-Aqso Panglia">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/Biodata Aqso/foto.jpg" alt="Foto Aqso" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">MA</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Muhammad Al-Aqso Panglia</h3>
-              <p>2603015088</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="student-card">
-          <a class="student-link" href="Data_Kelas/biodata-rafi/index.html" aria-label="Buka biodata Rafi Putra Riandy">
-            <div class="student-photo-wrap">
-              <img class="student-photo" src="Data_Kelas/biodata-rafi/foto.jpg" alt="Foto Rafi" loading="lazy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-              <span class="photo-fallback">RP</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="student-info">
-              <span class="student-tag">INFORMATIKA STUDENT</span>
-              <h3>Rafi Putra Riandy</h3>
-              <p>2603015012</p>
-              <span class="open-profile">Lihat biodata <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
+
+      <div class="student-grid" id="studentGrid"></div>
+
+      <div id="emptyState" hidden>
+        Mahasiswa yang kamu cari tidak ditemukan.
       </div>
-      <p class="empty-state" id="emptyState" hidden>Nama mahasiswa tidak ditemukan. Coba kata kunci lain.</p>
     </section>
   </main>
 
-  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">&lt;/&gt;</span><span>INFORMATIKA <b>1B</b></span></a><p>Built with curiosity. Connected by technology.</p><span>© 2026 · 1B INFORMATIKA</span></footer>
+  <footer>
+    <a class="brand" href="#home">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span>INFORMATIKA <b>1B</b></span>
+    </a>
+
+    <p>© 2026 1B Informatika — UHAMKA</p>
+    <a href="#home">Kembali ke atas ↑</a>
+  </footer>
 </body>
 </html>
