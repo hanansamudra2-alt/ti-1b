@@ -1,0 +1,103 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#08111f;--panel:#101d2d;--panel2:#132438;--text:#edf4fb;--muted:#91a3b7;--cyan:#55d6e8;--line:rgba(174,202,225,.15);--white:#f7fbff}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.ambient{position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(120px);opacity:.12;pointer-events:none;z-index:-1}
+.ambient-one{background:#168fa8;top:100px;left:-220px}.ambient-two{background:#345d80;top:700px;right:-250px}
+.topbar{height:78px;padding:0 7.5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(8,17,31,.88);backdrop-filter:blur(18px);z-index:20}
+.brand{display:flex;align-items:center;gap:11px;font:700 13px "Space Grotesk",sans-serif;letter-spacing:1.5px}
+.brand b{color:var(--cyan)}.brand-mark{display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(85,214,232,.55);border-radius:9px;color:var(--cyan);font:700 14px "Space Grotesk"}
+.topbar nav{display:flex;gap:34px}.topbar nav a,.top-cta{font-size:12px;color:#b5c3d1;transition:.2s}.topbar nav a:hover,.text-link:hover{color:var(--cyan)}
+.top-cta{border:1px solid var(--line);padding:11px 16px;border-radius:7px}.top-cta span{color:var(--cyan);margin-left:9px}
+.hero{min-height:660px;padding:105px 10% 90px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px;position:relative}
+.eyebrow,.section-label,.hero-kicker,.hero-note,.frame-top,.photo-caption,.student-tag,.directory-hint,.student-count span,.strip-stat span,footer>span{font-size:9px;letter-spacing:2px;font-weight:700}
+.eyebrow{color:#a8b9c9;display:flex;align-items:center;gap:10px}.status-dot,.live-label i{width:7px;height:7px;background:var(--cyan);border-radius:50%;box-shadow:0 0 12px var(--cyan)}
+.hero-kicker{color:var(--cyan);margin-top:38px}
+h1,h2{font-family:"Space Grotesk",sans-serif;letter-spacing:-2px}
+.hero h1{font-size:clamp(42px,5.2vw,70px);line-height:1.08;margin:17px 0 22px;max-width:660px}
+.hero h1 span,.class-strip h2 span,.section-heading h2 span{color:var(--cyan)}
+.hero-description{font-size:14px;line-height:1.9;color:var(--muted);max-width:470px}
+.hero-actions{display:flex;align-items:center;gap:27px;margin-top:32px}.button{padding:14px 19px;border-radius:6px;font-size:12px;font-weight:700;transition:.25s}.button-primary{background:var(--cyan);color:#06121d}.button-primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px #55d6e833}.button span{margin-left:15px}
+.text-link{font-size:12px;color:#c4d1de}.text-link span{color:var(--cyan);margin-left:8px}
+.hero-note{display:flex;align-items:center;gap:12px;color:#6f8296;margin-top:68px}.note-line{width:35px;height:1px;background:var(--cyan)}
+.hero-visual{position:relative;max-width:510px;width:100%;margin:auto}
+.visual-frame{padding:13px;background:rgba(18,34,51,.9);border:1px solid rgba(153,188,210,.2);border-radius:12px;box-shadow:0 30px 80px #0006;transform:rotate(1.5deg);position:relative;z-index:2}
+.frame-top{height:28px;display:flex;justify-content:space-between;align-items:flex-start;color:#7f93a8;font-size:8px}
+.live-label{display:flex;align-items:center;gap:7px;color:var(--cyan)}.live-label i{width:5px;height:5px}
+.class-photo{height:340px;background:linear-gradient(145deg,#18344a,#0c1a2a);border-radius:7px;overflow:hidden;position:relative}
+.class-photo>img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-placeholder{height:100%;display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;color:#a8bdcf;text-align:center;background:radial-gradient(ellipse at center,#1c4052,#0b1928 70%)}
+.placeholder-icon{width:46px;height:46px;border:1px dashed #55d6e899;border-radius:50%;display:grid;place-items:center;color:var(--cyan);font-size:25px}
+.photo-placeholder strong{font:600 12px "Space Grotesk";letter-spacing:2px;color:#e8f6fc}.photo-placeholder small{font-size:11px;line-height:1.8;color:#91a3b7}.photo-placeholder code{color:var(--cyan)}
+.photo-caption{position:absolute;bottom:0;left:0;right:0;padding:34px 18px 16px;background:linear-gradient(transparent,#06111ddd);display:flex;justify-content:space-between;color:#d7e5ef;font-size:8px}
+.photo-caption b{color:var(--cyan)}
+.floating-chip{position:absolute;z-index:3;background:#14263a;border:1px solid #7895a533;box-shadow:0 15px 35px #0005;border-radius:8px;padding:12px 15px;display:flex;align-items:center;gap:10px;font-size:8px;letter-spacing:1px;color:#9cb0c2;line-height:1.5}
+.floating-chip b{color:#eff8fc}.chip-symbol{font-size:20px;color:var(--cyan)}.chip-top{top:65px;right:-35px}.chip-bottom{bottom:55px;left:-45px}.visual-orbit{position:absolute;width:380px;height:380px;border:1px solid #55d6e81c;border-radius:50%;right:-60px;top:-30px}
+.hero-index{position:absolute;bottom:28px;right:8%;font:11px "Space Grotesk";color:#60758a;letter-spacing:2px}
+.class-strip{padding:65px 10%;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0c1827;display:grid;grid-template-columns:1.1fr 1fr auto;gap:45px;align-items:center}
+.section-label{color:var(--cyan)}.class-strip h2{font-size:27px;line-height:1.35;margin-top:15px;letter-spacing:-1px}.class-strip>p{font-size:12px;line-height:2;color:var(--muted);max-width:420px}
+.strip-stat{display:flex;align-items:center;gap:12px;border-left:1px solid var(--line);padding-left:28px}.strip-stat strong{font:700 39px "Space Grotesk";color:var(--cyan)}.strip-stat span{font-size:8px;line-height:1.7;color:#8fa2b5}
+.students-section{padding:105px 10% 115px}.section-heading{display:flex;justify-content:space-between;align-items:end}.section-heading h2{font-size:48px;margin-top:12px}.section-heading p{font-size:13px;color:var(--muted);margin-top:9px}
+.student-count{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:8px;padding:12px 17px}.student-count strong{font:600 29px "Space Grotesk";color:var(--cyan)}.student-count span{font-size:8px;line-height:1.7;color:#91a3b7}
+.directory-tools{display:flex;align-items:center;justify-content:space-between;margin:42px 0 25px;gap:20px}
+.search-box{height:48px;max-width:390px;width:100%;display:flex;align-items:center;gap:12px;padding:0 14px;background:#101e2e;border:1px solid var(--line);border-radius:7px;color:var(--cyan)}
+.search-box>span{font-size:24px}.search-box input{background:transparent;border:0;outline:0;color:var(--text);width:100%;font:12px "DM Sans"}.search-box input::placeholder{color:#73869a}.search-box kbd{font:9px "DM Sans";letter-spacing:1px;color:#71869b}
+.directory-hint{font-size:8px;color:#70859a}.directory-hint span{color:var(--cyan);margin-left:7px}
+.student-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
+.student-card{min-width:0;background:linear-gradient(145deg,#14263a,#0e1a29);border:1px solid var(--line);border-radius:9px;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s;animation:rise .55s both}
+.student-card:hover{transform:translateY(-7px);border-color:#55d6e87a;box-shadow:0 18px 35px #0004}
+.student-link{display:block;height:100%}.student-photo-wrap{height:190px;background:#1a3044;position:relative;overflow:hidden}
+.student-photo{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.student-card:hover .student-photo{transform:scale(1.06)}
+.photo-fallback{display:none;place-items:center;width:100%;height:100%;font:600 38px "Space Grotesk";color:#55d6e8;background:radial-gradient(circle,#244b5d,#14263a)}
+.card-arrow{position:absolute;right:11px;top:11px;width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:#08111fc9;color:var(--cyan);font-size:16px}
+.student-info{padding:17px 16px 18px}.student-tag{font-size:7px;color:var(--cyan);letter-spacing:1.5px}
+.student-info h3{font:600 15px "Space Grotesk";line-height:1.4;margin:9px 0 5px;min-height:42px}
+.student-info p{font-size:10px;color:#8296aa;letter-spacing:1px}
+.open-profile{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:17px;padding-top:12px;font-size:10px;color:#c2d0dd}.open-profile span{color:var(--cyan);font-size:16px}
+.empty-state{text-align:center;padding:50px;color:var(--muted);font-size:13px}
+footer{border-top:1px solid var(--line);padding:27px 10%;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#7f92a5}
+footer p{font-size:11px}footer>span{font-size:8px}
+@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1000px){.hero{padding-left:7%;padding-right:7%;gap:25px}.class-strip{padding-left:7%;padding-right:7%;gap:25px}}
+/* Directory: four biodata cards side by side on desktop */
+.student-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:850px){.student-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.student-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topbar{height:68px;padding:0 5%}.topbar nav{display:none}.top-cta{font-size:10px;padding:9px 11px}.hero{grid-template-columns:1fr;padding:75px 7% 80px;gap:55px}.hero h1{font-size:clamp(42px,11vw,62px)}.hero-note{margin-top:42px}.hero-visual{max-width:480px}.class-photo{height:280px}.chip-top{right:-8px}.chip-bottom{left:-8px}.visual-orbit{width:300px;height:300px;right:-15px}.class-strip{grid-template-columns:1fr;padding:50px 7%;gap:18px}.class-strip h2{font-size:25px}.strip-stat{border-left:0;border-top:1px solid var(--line);padding:18px 0 0}.students-section{padding:75px 6%}.section-heading h2{font-size:42px}.student-count{padding:9px 11px}.student-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.student-photo-wrap{height:155px}.student-info{padding:13px 11px}.student-info h3{font-size:13px;min-height:54px}.directory-tools{align-items:flex-start;flex-direction:column;margin-top:30px}.search-box{max-width:none}.directory-hint{font-size:7px}footer{padding:25px 6%;flex-wrap:wrap}footer p{order:3;width:100%}}
+@media(max-width:420px){.student-grid{grid-template-columns:1fr}.student-photo-wrap{height:220px}.hero-actions{gap:15px;flex-wrap:wrap}}
+
+
+/* FIX FINAL: paksa direktori biodata menjadi 4 kolom pada desktop */
+.students-section,
+#studentGrid {
+  width: 100%;
+  max-width: none;
+}
+#studentGrid.student-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  justify-content: stretch !important;
+  align-items: stretch;
+  gap: 18px !important;
+}
+#studentGrid .student-card {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+@media (max-width: 900px) {
+  #studentGrid.student-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 650px) {
+  #studentGrid.student-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 420px) {
+  #studentGrid.student-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
